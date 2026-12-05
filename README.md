@@ -4,6 +4,8 @@ A retrieval-augmented generation (RAG) chatbot that answers questions about your
 
 **Stack:** Python · OpenAI-compatible LLM API · ChromaDB vector store · Streamlit · pypdf
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HASAAAN-STACK/docuchat-rag-pdf-chatbot/blob/main/notebooks/colab_demo.ipynb) **Try it with no API key:** the Colab notebook runs a local Ollama model (`qwen2.5:7b` + `nomic-embed-text`) on a free T4 GPU, indexes the *Attention Is All You Need* paper and answers questions with page citations.
+
 ## How it works
 
 ```
